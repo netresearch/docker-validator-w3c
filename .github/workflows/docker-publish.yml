@@ -7,7 +7,7 @@ name: Docker
 # defined in docker-bake.hcl (bake-only container builds, org policy).
 #
 # Signing note: the previous inline step signed
-# `ghcr.io/netresearch/validator-w3c@<build-push digest>`. The reusable instead
+# `ghcr.io/lufox-digital/validator-w3c@<build-push digest>`. The reusable instead
 # runs `cosign sign --yes <tag>` over the tags enumerated from
 # `docker buildx bake --print`, so the digest is resolved by cosign at signing
 # time rather than taken from the build output. In practice that is the same
@@ -32,7 +32,7 @@ permissions: {}
 
 jobs:
   build:
-    uses: netresearch/.github/.github/workflows/build-container-bake.yml@main
+    uses: lufox-digital/.github/.github/workflows/build-container-bake.yml@main
     permissions:
       contents: read
       packages: write
@@ -50,7 +50,7 @@ jobs:
       bake-source: "."
       targets: app
       registry: ghcr.io
-      metadata-images: ghcr.io/netresearch/validator-w3c
+      metadata-images: ghcr.io/lufox-digital/validator-w3c
       # docker/metadata-action's four built-in defaults, previously implicit
       # (the old `Extract Docker metadata` step passed no `tags:`). Spelled out
       # so the published tag set is auditable at the call site.
