@@ -1,7 +1,7 @@
 FROM debian:stable-slim
 
-LABEL maintainer.1="Norman Bestfleisch <norman.bestfleisch@netresearch.de>" \
-      maintainer.2="Sebastian Mendel <sebastian.mendel@netresearch.de>"
+LABEL maintainer.1="Norman Bestfleisch <norman.bestfleisch@lufox.de>" \
+      maintainer.2="Sebastian Mendel <sebastian.mendel@lufox.de>"
 
 # dash.preinst: cannot remove /usr/share/man/man1/sh.distrib.1.gz: No such file or directory
 
